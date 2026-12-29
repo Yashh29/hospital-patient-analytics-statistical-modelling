@@ -1,0 +1,23 @@
+Variable,Category,Frequency,Percentage
+Gender,Female,804,53.6
+Gender,Male,696,46.400000000000006
+County,Clare,307,20.466666666666665
+County,Cork,156,10.4
+County,Limerick,582,38.800000000000004
+County,Other,210,14.000000000000002
+County,Tipperary,245,16.333333333333332
+AdmissionType,Day Case,196,13.066666666666665
+AdmissionType,Elective,635,42.333333333333336
+AdmissionType,Emergency,669,44.6
+Department,Cardiology,212,14.133333333333335
+Department,Medicine,432,28.799999999999997
+Department,Oncology,154,10.266666666666667
+Department,Orthopaedics,302,20.133333333333333
+Department,Surgery,400,26.666666666666668
+DiagnosisCategory,Cancer,228,15.2
+DiagnosisCategory,Cardiovascular,366,24.4
+DiagnosisCategory,Musculoskeletal,318,21.2
+DiagnosisCategory,Other,293,19.53333333333333
+DiagnosisCategory,Respiratory,295,19.666666666666664
+Readmission30,No,1292,86.13333333333333
+Readmission30,Yes,208,13.866666666666665

@@ -1,0 +1,6 @@
+PatientID,Age,LOS,Comorbidity_Count,PreviousAdmissions,OutpatientFollowUps,Invalid_Reason
+SCH0148,999,9,2,1,7,Age outside 0-120
+SCH0149,-1,5,1,1,2,Age outside 0-120
+SCH0240,94,-3,1,0,4,Negative LOS
+SCH0676,66,-1,1,0,NA,Negative LOS
+SCH1290,150,6,0,0,2,Age outside 0-120

@@ -1,0 +1,2 @@
+Test,Statistic,Numerator_DF,Denominator_DF,P_Value
+Welch one-way ANOVA,36.25664992859524,4,591.2458799279013,4.058957429223115e-27

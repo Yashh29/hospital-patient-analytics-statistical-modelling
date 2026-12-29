@@ -1,0 +1,5 @@
+Actual,Predicted_Class,Frequency
+No,No,1237
+No,Yes,25
+Yes,No,162
+Yes,Yes,38

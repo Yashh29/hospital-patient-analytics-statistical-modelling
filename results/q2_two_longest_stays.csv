@@ -1,0 +1,3 @@
+PatientID,Age,Gender,County,AdmissionType,Department,DiagnosisCategory,Comorbidity_Count,PreviousAdmissions,LOS,Readmission30,OutpatientFollowUps
+SCH0784,37,Female,Clare,Elective,Orthopaedics,Other,0,2,420,No,2
+SCH0720,77,Female,Cork,Emergency,Medicine,Other,2,2,380,Yes,4

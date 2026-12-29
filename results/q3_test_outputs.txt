@@ -1,0 +1,24 @@
+
+	One-way analysis of means (not assuming equal variances)
+
+data:  LOS and Department
+F = 36.257, num df = 4.00, denom df = 591.25, p-value < 2.2e-16
+
+
+	Kruskal-Wallis rank sum test
+
+data:  LOS by Department
+Kruskal-Wallis chi-squared = 264.24, df = 4, p-value < 2.2e-16
+
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  department_data$LOS and department_data$Department 
+
+             Cardiology Medicine Oncology Orthopaedics
+Medicine     1.8e-11    -        -        -           
+Oncology     < 2e-16    0.00142  -        -           
+Orthopaedics 0.10262    4.2e-15  < 2e-16  -           
+Surgery      6.9e-10    < 2e-16  < 2e-16  0.00031     
+
+P value adjustment method: BH 

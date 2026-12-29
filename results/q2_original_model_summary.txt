@@ -1,0 +1,50 @@
+
+Call:
+lm(formula = LOS ~ Age + Gender + AdmissionType + Department + 
+    DiagnosisCategory + Comorbidity_Count + PreviousAdmissions, 
+    data = los_data)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-17.21  -4.57  -1.63   2.06 411.22 
+
+Coefficients:
+                                  Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                      -10.85048    2.57008  -4.222 2.57e-05 ***
+Age                                0.13347    0.02946   4.531 6.36e-06 ***
+GenderMale                        -1.11929    0.85236  -1.313 0.189336    
+AdmissionTypeElective              7.16222    1.45557   4.921 9.62e-07 ***
+AdmissionTypeEmergency            11.15896    1.43807   7.760 1.60e-14 ***
+DepartmentMedicine                 4.97236    1.38189   3.598 0.000331 ***
+DepartmentOncology                 6.40811    1.74545   3.671 0.000250 ***
+DepartmentOrthopaedics             3.31505    1.52598   2.172 0.029987 *  
+DepartmentSurgery                  0.04570    1.45718   0.031 0.974984    
+DiagnosisCategoryCardiovascular    1.22646    1.38179   0.888 0.374913    
+DiagnosisCategoryMusculoskeletal   0.21703    1.42012   0.153 0.878558    
+DiagnosisCategoryOther             3.18287    1.44374   2.205 0.027639 *  
+DiagnosisCategoryRespiratory       0.95215    1.44600   0.658 0.510343    
+Comorbidity_Count                  1.27943    0.42789   2.990 0.002836 ** 
+PreviousAdmissions                 0.51687    0.35476   1.457 0.145343    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 16.17 on 1447 degrees of freedom
+Multiple R-squared:  0.137,	Adjusted R-squared:  0.1287 
+F-statistic: 16.41 on 14 and 1447 DF,  p-value: < 2.2e-16
+
+                                        2.5 %     97.5 %
+(Intercept)                      -15.89195554 -5.8090093
+Age                                0.07568354  0.1912518
+GenderMale                        -2.79128746  0.5527066
+AdmissionTypeElective              4.30695389 10.0174791
+AdmissionTypeEmergency             8.33803353 13.9798846
+DepartmentMedicine                 2.26162674  7.6830891
+DepartmentOncology                 2.98421841  9.8319933
+DepartmentOrthopaedics             0.32168181  6.3084265
+DepartmentSurgery                 -2.81271004  2.9041132
+DiagnosisCategoryCardiovascular   -1.48407617  3.9369893
+DiagnosisCategoryMusculoskeletal  -2.56868272  3.0027394
+DiagnosisCategoryOther             0.35081767  6.0149259
+DiagnosisCategoryRespiratory      -1.88434311  3.7886373
+Comorbidity_Count                  0.44007468  2.1187758
+PreviousAdmissions                -0.17902661  1.2127743

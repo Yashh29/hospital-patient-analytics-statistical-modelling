@@ -1,0 +1,12 @@
+Check,Value
+Original number of rows,1500
+Cleaned number of rows,1500
+Original duplicate complete rows,0
+Original duplicate patient IDs,0
+Invalid numerical observations identified,5
+Missing ages after cleaning,3
+Missing LOS after cleaning,2
+Missing comorbidity counts after cleaning,33
+Missing previous admissions after cleaning,0
+Missing outpatient follow-ups after cleaning,29
+Missing County values after cleaning,0

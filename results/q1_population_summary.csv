@@ -1,0 +1,12 @@
+Measure,Value
+Total patients,1500
+Female patients,804
+Male patients,696
+Mean age,56.96726786907148
+Median age,57
+Mean previous admissions,1.2693333333333334
+Mean comorbidity count,1.1370143149284253
+Mean length of stay,10.21562082777036
+Median length of stay,7
+Patients with 30-day readmission,208
+Patients with LOS of 30 days or more,60

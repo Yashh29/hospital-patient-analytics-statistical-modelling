@@ -1,0 +1,41 @@
+
+Call:
+MASS::glm.nb(formula = OutpatientFollowUps ~ Age + Gender + AdmissionType + 
+    Department + DiagnosisCategory + Comorbidity_Count + PreviousAdmissions + 
+    LOS, data = followup_data, init.theta = 11752.11951, link = log)
+
+Coefficients:
+                                   Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                      -0.1147162  0.1117794  -1.026    0.305    
+Age                               0.0115426  0.0009455  12.207  < 2e-16 ***
+GenderMale                       -0.0064821  0.0263271  -0.246    0.806    
+AdmissionTypeElective             1.4829878  0.0904471  16.396  < 2e-16 ***
+AdmissionTypeEmergency            1.1886786  0.0913047  13.019  < 2e-16 ***
+DepartmentMedicine               -0.2302175  0.0382114  -6.025 1.69e-09 ***
+DepartmentOncology                0.3217385  0.0428695   7.505 6.14e-14 ***
+DepartmentOrthopaedics           -0.5248407  0.0475510 -11.037  < 2e-16 ***
+DepartmentSurgery                -0.5242355  0.0445665 -11.763  < 2e-16 ***
+DiagnosisCategoryCardiovascular  -0.3316152  0.0373900  -8.869  < 2e-16 ***
+DiagnosisCategoryMusculoskeletal -0.5670617  0.0416046 -13.630  < 2e-16 ***
+DiagnosisCategoryOther           -0.5457847  0.0422290 -12.924  < 2e-16 ***
+DiagnosisCategoryRespiratory     -0.5952890  0.0425960 -13.975  < 2e-16 ***
+Comorbidity_Count                 0.1289128  0.0113372  11.371  < 2e-16 ***
+PreviousAdmissions                0.0126533  0.0095469   1.325    0.185    
+LOS                              -0.0001063  0.0008687  -0.122    0.903    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for Negative Binomial(11752.12) family taken to be 1)
+
+    Null deviance: 3963.0  on 1433  degrees of freedom
+Residual deviance: 1511.6  on 1418  degrees of freedom
+AIC: 5669.1
+
+Number of Fisher Scoring iterations: 1
+
+
+              Theta:  11752 
+          Std. Err.:  76329 
+Warning while fitting theta: alternation limit reached 
+
+ 2 x log-likelihood:  -5635.082 

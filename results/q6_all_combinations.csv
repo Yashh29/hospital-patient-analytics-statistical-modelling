@@ -1,0 +1,16 @@
+AdmissionType,Department,n
+Day Case,Cardiology,0
+Elective,Cardiology,109
+Emergency,Cardiology,103
+Day Case,Medicine,0
+Elective,Medicine,218
+Emergency,Medicine,213
+Day Case,Oncology,0
+Elective,Oncology,77
+Emergency,Oncology,77
+Day Case,Orthopaedics,76
+Elective,Orthopaedics,104
+Emergency,Orthopaedics,121
+Day Case,Surgery,119
+Elective,Surgery,127
+Emergency,Surgery,154
